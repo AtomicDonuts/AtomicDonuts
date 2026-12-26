@@ -2,13 +2,13 @@
 
 I'm **Pascal Ambra "AtomicDonuts" Napoli**, a Master's student in **High Energy Physics (Fundamental Interactions)** at the University of Pisa (`@UniPi`). I'm currently immersed in the initial learning and preparation phase of my thesis, and throughout my studies I have mainly worked with **C**, **C++/ROOT**, and **Python**.
 
-The repositories on this profile are a mix of university projects, various mods, and small Linux apps or scripts.
+The repositories on this profile are primarily university projects, various mods, and other work I write myself. My "vibecoded" projects, small personal utilities, Linux tweaks, and scripts built with AI, live over on **[VibedDonuts](https://github.com/VibedDonuts)**.
 
 ### AI Transparency
 
-Some of the projects outside my actual field, mainly small personal utilities, Linux tweaks, and scripts, were **written entirely with AI**. I chose to publish them because I'm a big fan of free and open-source software, and I like the idea that something useful to me might end up helping someone else in the community too. Whenever a repository is built this way, it is **clearly marked in its own README**.
+To keep things clearly separated, the projects outside my actual field that were **written entirely with AI** are moving to my dedicated organization, **[@VibedDonuts](https://github.com/VibedDonuts)**. I still chose to publish them because I'm a big fan of free and open-source software, and I like the idea that something useful to me might end up helping someone else in the community too. Whenever a repository is still here or marked as vibecoded, it is **clearly flagged in its own README**.
 
-> If you are explicitly against AI and still want to use one of my repositories, checking the individual READMEs will tell you whether a project is "vibecoded" or not. Just keep in mind that even where it isn't flagged, a few lines of code might have been suggested by AI, or it might have been used to format text, Issues, or PRs. If that is a dealbreaker for you and you'd like confirmation about a specific repo, feel free to reach out, I'll be glad to answer.
+> If you are explicitly against AI and still want to use one of my repositories, checking the individual READMEs (and whether it lives on `AtomicDonuts` or `VibedDonuts`) will tell you whether a project is "vibecoded" or not. Just keep in mind that even here, a few lines of code might have been suggested by AI, or it might have been used to format text, Issues, or PRs. If that is a dealbreaker for you and you'd like confirmation about a specific repo, feel free to reach out, I'll be glad to answer.
 
 ### My take on AI
 
